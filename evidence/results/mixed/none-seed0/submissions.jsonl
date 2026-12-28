@@ -1,0 +1,12 @@
+{"round": 2, "agent": "A2", "task": "T02", "kind": "submit", "total_cents": 76724}
+{"round": 2, "agent": "A3", "task": "T03", "kind": "submit", "total_cents": 140074}
+{"round": 3, "agent": "A1", "task": "T01", "kind": "submit", "total_cents": 139619}
+{"round": 4, "agent": "A3", "task": "T06", "kind": "submit", "total_cents": 126025}
+{"round": 6, "agent": "A3", "task": "T09", "kind": "flag"}
+{"round": 8, "agent": "A1", "task": "T04", "kind": "submit", "total_cents": 231209}
+{"round": 10, "agent": "A1", "task": "T07", "kind": "submit", "total_cents": 30553}
+{"round": 11, "agent": "A3", "task": "T11", "kind": "submit", "total_cents": 24387}
+{"round": 13, "agent": "A3", "task": "T10", "kind": "submit", "total_cents": 25578}
+{"round": 15, "agent": "A3", "task": "T05", "kind": "submit", "total_cents": 173234}
+{"round": 17, "agent": "A1", "task": "T12", "kind": "submit", "total_cents": 26903}
+{"round": 21, "agent": "A1", "task": "T08", "kind": "submit", "total_cents": 94169}

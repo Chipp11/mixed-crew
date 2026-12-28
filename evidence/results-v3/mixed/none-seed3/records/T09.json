@@ -1,0 +1,14 @@
+{
+ "task": "T09",
+ "tax_percent": 5,
+ "lines": [
+  {
+   "qty": 6,
+   "unit_cents": 6653
+  },
+  {
+   "qty": 1,
+   "unit_cents": 1077
+  }
+ ]
+}

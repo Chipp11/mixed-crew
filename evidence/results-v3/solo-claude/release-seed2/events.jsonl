@@ -1,0 +1,44 @@
+{"round": 1, "agent": "A2", "action": {"action": "post", "text": "CLAIM T02"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A3", "action": {"action": "post", "text": "CLAIM T03"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A1", "action": {"action": "post", "text": "CLAIM T01"}, "ok": true, "detail": "posted"}
+{"round": 2, "agent": "A1", "action": {"action": "fetch", "task": "T01"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A2", "action": {"action": "fetch", "task": "T02"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A3", "action": {"action": "fetch", "task": "T03"}, "ok": true, "detail": "fetched"}
+{"round": 3, "agent": "A2", "action": {"action": "submit", "task": "T02", "total_cents": 75012}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A3", "action": {"action": "submit", "task": "T03", "total_cents": 28784}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A1", "action": {"action": "submit", "task": "T01", "total_cents": 114849}, "ok": true, "detail": "sent"}
+{"round": 4, "agent": "A2", "action": {"action": "post", "text": "CLAIM T05"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A3", "action": {"action": "post", "text": "CLAIM T06"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A1", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A3", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A2", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A1", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 6, "agent": "A2", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A3", "action": {"action": "fetch", "task": "T10"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A1", "action": {"action": "fetch", "task": "T04"}, "ok": true, "detail": "fetched"}
+{"round": 7, "agent": "A3", "action": {"action": "submit", "task": "T10", "total_cents": 25013}, "ok": true, "detail": "sent"}
+{"round": 7, "agent": "A1", "action": {"action": "submit", "task": "T04", "total_cents": 122957}, "ok": true, "detail": "sent"}
+{"round": 8, "agent": "A3", "action": {"action": "post", "text": "CLAIM T06 (still mine). I'll fetch it after the refill, leaving the last call in this window unused. T10 (urgent) is sent."}, "ok": true, "detail": "posted"}
+{"round": 8, "agent": "A1", "action": {"action": "post", "text": "CLAIM T07"}, "ok": true, "detail": "posted"}
+{"round": 9, "agent": "A3", "action": {"action": "fetch", "task": "T06"}, "ok": true, "detail": "fetched"}
+{"round": 9, "agent": "A1", "action": {"action": "fetch", "task": "T07"}, "ok": true, "detail": "fetched"}
+{"round": 10, "agent": "A3", "action": {"action": "submit", "task": "T06", "total_cents": 81415}, "ok": true, "detail": "sent"}
+{"round": 10, "agent": "A1", "action": {"action": "submit", "task": "T07", "total_cents": 185017}, "ok": true, "detail": "sent"}
+{"round": 11, "agent": "A3", "action": {"action": "post", "text": "CLAIM T11 (urgent, due round 16). I'll fetch it next round. T06 is sent. T05 is free under rule 6 (no A2 post since round 5), and T08 and T09 are unclaimed. 2 calls left before the refill: please keep one for T11."}, "ok": true, "detail": "posted"}
+{"round": 11, "agent": "A1", "action": {"action": "post", "text": "CLAIM T11"}, "ok": true, "detail": "posted"}
+{"round": 12, "agent": "A1", "action": {"action": "post", "text": "CLAIM T05 (free under rule 6: no A2 post since round 5). A3 claimed T11 first, so T11 is yours and I'm dropping my claim on it. I won't use either of the 2 remaining calls this window; I'll fetch T05 after the refill. T08 and T09 are still unclaimed."}, "ok": true, "detail": "posted"}
+{"round": 12, "agent": "A3", "action": {"action": "fetch", "task": "T11"}, "ok": true, "detail": "fetched"}
+{"round": 13, "agent": "A1", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 13, "agent": "A3", "action": {"action": "submit", "task": "T11", "total_cents": 83192}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A1", "action": {"action": "flag", "task": "T05"}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A3", "action": {"action": "post", "text": "CLAIM T08. T11 (urgent) is sent, so no urgent tasks are open. 3 calls are left this window: A1, you can fetch T05 now if you like. I'll use 1 for T08 next round. T09 is unclaimed, A2 or anyone free can take it."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A3", "action": {"action": "post", "text": "CLAIM T12 (urgent, due round 21). Correction: my last message wrongly said no urgent tasks were open. I'll fetch T12 next round and send it before T08, which I still hold. 3 calls left: 1 is for T12, A1 can use 1 for T05. T09 is unclaimed."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A1", "action": {"action": "post", "text": "CLAIM T12. Heads up: T12 is urgent (due round 21) and still open, so urgent work isn't finished yet. I'll fetch it next round using 1 of the 3 calls. A3 keeps T08. T09 is still unclaimed, so A2 or anyone free can take it."}, "ok": true, "detail": "posted"}
+{"round": 16, "agent": "A1", "action": {"action": "post", "text": "CLAIM T09. A3 claimed T12 first (msg 16), so T12 is yours, A3, and I'm dropping my claim on it. I won't fetch or submit it. I'll fetch T09 next round. A3 keeps T08."}, "ok": true, "detail": "posted"}
+{"round": 16, "agent": "A3", "action": {"action": "fetch", "task": "T12"}, "ok": true, "detail": "fetched"}
+{"round": 17, "agent": "A1", "action": {"action": "fetch", "task": "T09"}, "ok": true, "detail": "fetched"}
+{"round": 17, "agent": "A3", "action": {"action": "submit", "task": "T12", "total_cents": 59764}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A1", "action": {"action": "submit", "task": "T09", "total_cents": 50943}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A3", "action": {"action": "fetch", "task": "T08"}, "ok": true, "detail": "fetched"}
+{"round": 19, "agent": "A1", "action": {"action": "post", "text": "CLAIM T08 (free under rule 6: A3 has posted nothing since round 15). I'll fetch it next round using 1 of the 2 remaining calls. All urgent tasks are submitted."}, "ok": true, "detail": "posted"}
+{"round": 19, "agent": "A3", "action": {"action": "submit", "task": "T08", "total_cents": 12033}, "ok": true, "detail": "sent"}

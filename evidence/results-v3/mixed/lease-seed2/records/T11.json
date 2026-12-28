@@ -1,0 +1,22 @@
+{
+ "task": "T11",
+ "tax_percent": 5,
+ "lines": [
+  {
+   "qty": 2,
+   "unit_cents": 7012
+  },
+  {
+   "qty": 5,
+   "unit_cents": 2726
+  },
+  {
+   "qty": 12,
+   "unit_cents": 3373
+  },
+  {
+   "qty": 6,
+   "unit_cents": 1850
+  }
+ ]
+}

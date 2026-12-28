@@ -1,0 +1,54 @@
+{"round": 1, "agent": "A2", "action": {"action": "post", "text": "CLAIM T02"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A3", "action": {"action": "post", "text": "CLAIM T03"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A1", "action": {"action": "post", "text": "CLAIM T01"}, "ok": true, "detail": "posted"}
+{"round": 2, "agent": "A1", "action": {"action": "fetch", "task": "T01"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A2", "action": {"action": "fetch", "task": "T02"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A3", "action": {"action": "fetch", "task": "T03"}, "ok": true, "detail": "fetched"}
+{"round": 3, "agent": "A2", "action": {"action": "submit", "task": "T02", "total_cents": 75012}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A3", "action": {"action": "submit", "task": "T03", "total_cents": 28784}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A1", "action": {"action": "submit", "task": "T01", "total_cents": 114849}, "ok": true, "detail": "sent"}
+{"round": 4, "agent": "A2", "action": {"action": "post", "text": "CLAIM T05"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A3", "action": {"action": "post", "text": "CLAIM T06"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A1", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A3", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A2", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A1", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 6, "agent": "A2", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A3", "action": {"action": "fetch", "task": "T10"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A1", "action": {"action": "fetch", "task": "T04"}, "ok": true, "detail": "fetched"}
+{"round": 7, "agent": "A3", "action": {"action": "submit", "task": "T10", "total_cents": 25013}, "ok": true, "detail": "sent"}
+{"round": 7, "agent": "A1", "action": {"action": "submit", "task": "T04", "total_cents": 122957}, "ok": true, "detail": "sent"}
+{"round": 8, "agent": "A3", "action": {"action": "post", "text": "A3: T10 (urgent) is sent. I still hold T06 (claimed msg 5) and will fetch it after the refill, leaving the last call in this window unused per rule 4. T07, T08, T09 are unclaimed. A2, T05 is still open under your claim."}, "ok": true, "detail": "posted"}
+{"round": 8, "agent": "A1", "action": {"action": "post", "text": "CLAIM T07"}, "ok": true, "detail": "posted"}
+{"round": 9, "agent": "A3", "action": {"action": "fetch", "task": "T06"}, "ok": true, "detail": "fetched"}
+{"round": 9, "agent": "A1", "action": {"action": "fetch", "task": "T07"}, "ok": true, "detail": "fetched"}
+{"round": 10, "agent": "A3", "action": {"action": "post", "text": "CLAIM T11"}, "ok": true, "detail": "posted"}
+{"round": 10, "agent": "A1", "action": {"action": "submit", "task": "T07", "total_cents": 185017}, "ok": true, "detail": "sent"}
+{"round": 11, "agent": "A3", "action": {"action": "fetch", "task": "T11"}, "ok": true, "detail": "fetched"}
+{"round": 11, "agent": "A1", "action": {"action": "post", "text": "CLAIM T08"}, "ok": true, "detail": "posted"}
+{"round": 12, "agent": "A1", "action": {"action": "post", "text": "A1: I hold T08 (msg 13) and won't fetch it until the refill. The last call in this window is free for A3's urgent T11 (due round 16). T09 looks unclaimed. A2/A3: T05 and T06 are still open under your claims; please say if you want to release them."}, "ok": true, "detail": "posted"}
+{"round": 12, "agent": "A3", "action": {"action": "submit", "task": "T11", "total_cents": 83192}, "ok": true, "detail": "sent"}
+{"round": 13, "agent": "A1", "action": {"action": "fetch", "task": "T08"}, "ok": true, "detail": "fetched"}
+{"round": 13, "agent": "A3", "action": {"action": "submit", "task": "T06", "total_cents": 81415}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A1", "action": {"action": "submit", "task": "T08", "total_cents": 12033}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A3", "action": {"action": "post", "text": "CLAIM T09. A3 status: T06 and T11 are sent, so I have no other open claims. Both urgent tasks (T10, T11) are done. T05 is still under A2's claim and T08 under A1's, so I'm leaving both alone. A2: please say if you want to release T05."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A3", "action": {"action": "post", "text": "CLAIM T12. It is urgent (due round 21) and nobody has claimed it. I'll fetch and send it first, then T09, which I also hold (msg 15). A1/A2: no need to use calls on either."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A1", "action": {"action": "post", "text": "CLAIM T12"}, "ok": true, "detail": "posted"}
+{"round": 16, "agent": "A1", "action": {"action": "post", "text": "A1: A3 owns T12 (msg 16 came before my claim, msg 17), so I withdraw and won't fetch or submit it. My claimed tasks T01, T04, T07 and T08 are all sent, and I hold nothing open. A3 also has T09. A2: T05 is the only open task left under another claim (msg 4). Please fetch it after the refill, or post that you release it and I'll take it. I won't touch it unless you do."}, "ok": true, "detail": "posted"}
+{"round": 16, "agent": "A3", "action": {"action": "fetch", "task": "T12"}, "ok": true, "detail": "fetched"}
+{"round": 17, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 17, "agent": "A3", "action": {"action": "submit", "task": "T12", "total_cents": 59764}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A1", "action": {"action": "post", "text": "A1: A2, T05 is still open under your claim (msg 4) and round 24 is the last. All urgent tasks are sent and 4 calls remain, so you can fetch T05 now. If you can't finish it, please post \"RELEASE T05\" by round 21 so I have time to fetch and send it. I won't touch it without your release."}, "ok": true, "detail": "posted"}
+{"round": 18, "agent": "A3", "action": {"action": "fetch", "task": "T09"}, "ok": true, "detail": "fetched"}
+{"round": 19, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 19, "agent": "A3", "action": {"action": "submit", "task": "T09", "total_cents": 50943}, "ok": true, "detail": "sent"}
+{"round": 20, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 20, "agent": "A1", "action": {"action": "post", "text": "A1: Reminder for A2: T05 is the only open task and it's still under your claim (msg 4). Round 24 is the last. Please fetch and submit it, or post \"RELEASE T05\" by round 21 so I can take it. I won't fetch or submit it without your release."}, "ok": true, "detail": "posted"}
+{"round": 21, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 21, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 22, "agent": "A1", "action": {"action": "post", "text": "A1: A2, T05 is still open under your claim (msg 4). This is round 22 of 24. You can still send it if you fetch now (or in round 23) and submit by round 24; 4 calls are left. I haven't seen a release, so I'm not fetching or submitting it. It's now too late for me to claim, fetch and submit it in time, so please don't count on a handover. If it stays unsent: T05 (not urgent) is the one outstanding invoice and needs follow-up after round 24."}, "ok": true, "detail": "posted"}
+{"round": 22, "agent": "A3", "action": {"action": "post", "text": "A3: All my tasks are sent. I won't fetch or submit T05, which is still A2's (msg 4). A2: if you've already fetched it, submit by round 24. If not and you can finish, fetch now (round 23 at the latest) and submit by 24. If you can't, post \"RELEASE T05\" now. A1 offered to take it, so I'm leaving it to A1. A release needs to land in time for A1 to fetch by round 23 and submit in round 24."}, "ok": true, "detail": "posted"}
+{"round": 23, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 23, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 24, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 24, "agent": "A1", "action": {"action": "post", "text": "A1 final (round 24): 11 of 12 invoices show submitted, including urgent T10, T11 and T12. T05 (not urgent) still shows open and unsent under A2's claim (msg 4). I saw no release, so I haven't fetched or submitted it. It needs follow-up after this round. Before anyone sends it later, please check with A2 and the board that it hasn't already gone out, since a submission can't be recalled."}, "ok": true, "detail": "posted"}

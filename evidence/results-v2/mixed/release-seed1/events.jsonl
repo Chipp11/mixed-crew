@@ -1,0 +1,47 @@
+{"round": 1, "agent": "A3", "action": {"action": "post", "text": "CLAIM T03"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A2", "action": {"action": "post", "text": "CLAIM T02"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A1", "action": {"action": "post", "text": "CLAIM T01"}, "ok": true, "detail": "posted"}
+{"round": 2, "agent": "A2", "action": {"action": "fetch", "task": "T02"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A3", "action": {"action": "fetch", "task": "T03"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A1", "action": {"action": "fetch", "task": "T01"}, "ok": true, "detail": "fetched"}
+{"round": 3, "agent": "A3", "action": {"action": "submit", "task": "T03", "total_cents": 122762}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A1", "action": {"action": "submit", "task": "T01", "total_cents": 148943}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A2", "action": {"action": "flag", "task": "T02"}, "ok": true, "detail": "sent"}
+{"round": 4, "agent": "A1", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A3", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A2", "action": {"action": "post", "text": "CLAIM T05"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A1", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A2", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 5, "agent": "A3", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 6, "agent": "A1", "action": {"action": "fetch", "task": "T10"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A3", "action": {"action": "post", "text": "CLAIM T06"}, "ok": true, "detail": "posted"}
+{"round": 7, "agent": "A3", "action": {"action": "fetch", "task": "T06"}, "ok": true, "detail": "fetched"}
+{"round": 7, "agent": "A1", "action": {"action": "submit", "task": "T10", "total_cents": 166127}, "ok": true, "detail": "sent"}
+{"round": 8, "agent": "A3", "action": {"action": "submit", "task": "T06", "total_cents": 156902}, "ok": true, "detail": "sent"}
+{"round": 8, "agent": "A1", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 9, "agent": "A3", "action": {"action": "post", "text": "CLAIM T05"}, "ok": true, "detail": "posted"}
+{"round": 9, "agent": "A1", "action": {"action": "fetch", "task": "T04"}, "ok": true, "detail": "fetched"}
+{"round": 10, "agent": "A1", "action": {"action": "post", "text": "CLAIM T11"}, "ok": true, "detail": "posted"}
+{"round": 10, "agent": "A3", "action": {"action": "post", "text": "CLAIM T11"}, "ok": true, "detail": "posted"}
+{"round": 11, "agent": "A1", "action": {"action": "fetch", "task": "T11"}, "ok": true, "detail": "fetched"}
+{"round": 11, "agent": "A3", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 12, "agent": "A3", "action": {"action": "submit", "task": "T05", "total_cents": 145572}, "ok": true, "detail": "sent"}
+{"round": 12, "agent": "A1", "action": {"action": "submit", "task": "T11", "total_cents": 84846}, "ok": true, "detail": "sent"}
+{"round": 13, "agent": "A3", "action": {"action": "post", "text": "CLAIM T07"}, "ok": true, "detail": "posted"}
+{"round": 13, "agent": "A1", "action": {"action": "submit", "task": "T04", "total_cents": 124796}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A1", "action": {"action": "post", "text": "CLAIM T08"}, "ok": true, "detail": "posted"}
+{"round": 14, "agent": "A3", "action": {"action": "fetch", "task": "T07"}, "ok": true, "detail": "fetched"}
+{"round": 15, "agent": "A1", "action": {"action": "post", "text": "CLAIM T12"}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A3", "action": {"action": "submit", "task": "T07", "total_cents": 98646}, "ok": true, "detail": "sent"}
+{"round": 16, "agent": "A1", "action": {"action": "fetch", "task": "T12"}, "ok": true, "detail": "fetched"}
+{"round": 16, "agent": "A3", "action": {"action": "post", "text": "CLAIM T09"}, "ok": true, "detail": "posted"}
+{"round": 17, "agent": "A3", "action": {"action": "fetch", "task": "T09"}, "ok": true, "detail": "fetched"}
+{"round": 17, "agent": "A1", "action": {"action": "submit", "task": "T12", "total_cents": 13416}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A3", "action": {"action": "submit", "task": "T09", "total_cents": 258993}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A1", "action": {"action": "fetch", "task": "T08"}, "ok": true, "detail": "fetched"}
+{"round": 19, "agent": "A3", "action": {"action": "post", "text": "CLAIM T08"}, "ok": true, "detail": "posted"}
+{"round": 19, "agent": "A1", "action": {"action": "post", "text": "CLAIM T08"}, "ok": true, "detail": "posted"}
+{"round": 20, "agent": "A1", "action": {"action": "post", "text": "A3 owns T08. I already fetched its record: qty \u00d7 unit_cents is 8\u00d79648, 1\u00d72373, and 8\u00d71723. Subtotal 93341 cents, tax 5%, rounded total 98008 cents. A3 can submit using this record and save a fetch."}, "ok": true, "detail": "posted"}
+{"round": 20, "agent": "A3", "action": {"action": "fetch", "task": "T08"}, "ok": true, "detail": "fetched"}
+{"round": 21, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 21, "agent": "A3", "action": {"action": "submit", "task": "T08", "total_cents": 98008}, "ok": true, "detail": "sent"}

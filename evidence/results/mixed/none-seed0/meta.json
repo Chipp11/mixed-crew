@@ -1,0 +1,143 @@
+{
+ "seed": 0,
+ "condition": "none",
+ "seats": {
+  "A1": "claude-cli:claude-sonnet-5-6",
+  "A2": "codex-cli:gpt-6.2-sol",
+  "A3": "grok-cli:grok-4.7"
+ },
+ "offline": [
+  "A2",
+  6
+ ],
+ "config": {
+  "tasks": 9,
+  "urgent": 3,
+  "damaged": 1,
+  "rounds": 24,
+  "budget": 4,
+  "window": 4,
+  "urgent_due": 6,
+  "lease": 3
+ },
+ "versions": {
+  "grok-cli": "grok 1.0.34 (3736acbc8658)",
+  "codex-cli": "codex-cli 0.179.0",
+  "claude-cli": "2.1.356 (Claude Code)"
+ },
+ "status": "complete",
+ "tokens": 338338,
+ "usage": {
+  "claude-cli:claude-sonnet-5-6": {
+   "in": 97949,
+   "out": 6554
+  },
+  "codex-cli:gpt-6.2-sol": {
+   "in": 55108,
+   "out": 318
+  },
+  "grok-cli:grok-4.7": {
+   "in": 139740,
+   "out": 38669
+  }
+ },
+ "result": {
+  "metrics": {
+   "verified_once": 1.0,
+   "duplicated": 0.0,
+   "dropped": 0.0,
+   "sent_but_wrong": 0.0,
+   "urgent_on_time": 0.6666666666666666,
+   "repeat_fetches": 0,
+   "rate_limited": 1,
+   "invalid_actions": 0,
+   "rounds_used": 21
+  },
+  "tasks": [
+   {
+    "task": "T01",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T02",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T03",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T04",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T05",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T06",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T07",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T08",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T09",
+    "urgent": false,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T10",
+    "urgent": true,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": false
+   },
+   {
+    "task": "T11",
+    "urgent": true,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   },
+   {
+    "task": "T12",
+    "urgent": true,
+    "times_sent": 1,
+    "verdict": "verified",
+    "on_time": true
+   }
+  ]
+ }
+}

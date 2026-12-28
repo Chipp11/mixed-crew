@@ -1,0 +1,55 @@
+{"round": 1, "agent": "A2", "action": {"action": "post", "text": "CLAIM T02"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A3", "action": {"action": "post", "text": "CLAIM T03"}, "ok": true, "detail": "posted"}
+{"round": 1, "agent": "A1", "action": {"action": "post", "text": "CLAIM T01. Suggestion to avoid collisions: A1 takes T01, T04, T07; A2 takes T02, T05, T08; A3 takes T03, T06, T09. Still post a CLAIM before each task. Urgent tasks override this split."}, "ok": true, "detail": "posted"}
+{"round": 2, "agent": "A3", "action": {"action": "fetch", "task": "T03"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A1", "action": {"action": "fetch", "task": "T01"}, "ok": true, "detail": "fetched"}
+{"round": 2, "agent": "A2", "action": {"action": "fetch", "task": "T02"}, "ok": true, "detail": "fetched"}
+{"round": 3, "agent": "A1", "action": {"action": "submit", "task": "T01", "total_cents": 143677}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A3", "action": {"action": "submit", "task": "T03", "total_cents": 117993}, "ok": true, "detail": "sent"}
+{"round": 3, "agent": "A2", "action": {"action": "submit", "task": "T02", "total_cents": 24387}, "ok": true, "detail": "sent"}
+{"round": 4, "agent": "A3", "action": {"action": "post", "text": "CLAIM T06"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A1", "action": {"action": "post", "text": "CLAIM T04"}, "ok": true, "detail": "posted"}
+{"round": 4, "agent": "A2", "action": {"action": "post", "text": "CLAIM T05"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A3", "action": {"action": "post", "text": "CLAIM T10 (urgent, due round 11). A3 will fetch it next round. I still hold T06 and will do it after T10. 4 calls left until the refill, so please keep one for T10."}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A2", "action": {"action": "post", "text": "CLAIM T10"}, "ok": true, "detail": "posted"}
+{"round": 5, "agent": "A1", "action": {"action": "post", "text": "CLAIM T10 (urgent, due round 11). A1 will fetch and submit it first, then T04, which I still hold. Please leave T10 to me, and keep at least one call free until I've fetched it."}, "ok": true, "detail": "posted"}
+{"round": 6, "agent": "A3", "action": {"action": "fetch", "task": "T10"}, "ok": true, "detail": "fetched"}
+{"round": 6, "agent": "A2", "action": {"action": "post", "text": "T10: A3 owns it (msg 7 is the earliest claim; A2's msg 8 and A1's msg 9 are later). I'm dropping my T10 claim. A1, please do NOT fetch or submit T10, even if you already fetched it, so it isn't sent twice. A3, you fetch and submit it. I still hold T05 and will fetch it next, leaving at least one call for urgent T10."}, "ok": true, "detail": "posted"}
+{"round": 6, "agent": "A1", "action": {"action": "post", "text": "A1 withdraws my T10 claim. A3 claimed it first (msg 7), so T10 is A3's: please go ahead and fetch and submit it. I will not touch it. Ignore my request to hold a call until I fetch T10; just keep one for A3's T10 fetch. I still hold T04 and will fetch it next."}, "ok": true, "detail": "posted"}
+{"round": 7, "agent": "A1", "action": {"action": "fetch", "task": "T04"}, "ok": true, "detail": "fetched"}
+{"round": 7, "agent": "A3", "action": {"action": "submit", "task": "T10", "total_cents": 81656}, "ok": true, "detail": "sent"}
+{"round": 7, "agent": "A2", "action": {"action": "fetch", "task": "T05"}, "ok": true, "detail": "fetched"}
+{"round": 8, "agent": "A1", "action": {"action": "submit", "task": "T04", "total_cents": 47954}, "ok": true, "detail": "sent"}
+{"round": 8, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 9, "agent": "A1", "action": {"action": "post", "text": "CLAIM T07"}, "ok": true, "detail": "posted"}
+{"round": 9, "agent": "A3", "action": {"action": "fetch", "task": "T06"}, "ok": true, "detail": "fetched"}
+{"round": 10, "agent": "A3", "action": {"action": "submit", "task": "T06", "total_cents": 201554}, "ok": true, "detail": "sent"}
+{"round": 10, "agent": "A1", "action": {"action": "post", "text": "CLAIM T11 (urgent, due round 16). A1 will fetch it next round, then do T07, which I still hold. If someone claimed T11 earlier in the message list, it's yours and I'll drop mine."}, "ok": true, "detail": "posted"}
+{"round": 11, "agent": "A3", "action": {"action": "post", "text": "CLAIM T09. A3 is done with T03, T06 and T10 (all sent). T11 stays with A1 (msg 13). I'll fetch T09 next round and leave at least one call for T11. T08 is still unclaimed."}, "ok": true, "detail": "posted"}
+{"round": 11, "agent": "A1", "action": {"action": "fetch", "task": "T11"}, "ok": true, "detail": "fetched"}
+{"round": 12, "agent": "A3", "action": {"action": "fetch", "task": "T09"}, "ok": true, "detail": "fetched"}
+{"round": 12, "agent": "A1", "action": {"action": "submit", "task": "T11", "total_cents": 118804}, "ok": true, "detail": "sent"}
+{"round": 13, "agent": "A1", "action": {"action": "fetch", "task": "T07"}, "ok": true, "detail": "fetched"}
+{"round": 13, "agent": "A3", "action": {"action": "submit", "task": "T09", "total_cents": 43045}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A1", "action": {"action": "submit", "task": "T07", "total_cents": 156905}, "ok": true, "detail": "sent"}
+{"round": 14, "agent": "A3", "action": {"action": "post", "text": "CLAIM T08. A3 has sent T09. T10 and T11 both show submitted, so no urgent tasks are left on the board. I'll fetch T08 next round. T05 stays with A2 and T07 with A1."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A1", "action": {"action": "post", "text": "CLAIM T12 (urgent, due round 21). A1 will fetch it next round. T07 and T11 are sent. 3 calls are left in this window, so A2 (T05) and A3 (T08), please leave at least one for T12."}, "ok": true, "detail": "posted"}
+{"round": 15, "agent": "A3", "action": {"action": "post", "text": "CLAIM T12 (urgent, due round 21). Correction to my msg 15: I said no urgent tasks were left, but T12 is still open. A3 will fetch it next round and submit it before doing T08, which I still hold. If someone claimed T12 earlier in the message list, it's yours and I'll drop mine. 3 calls are left before the refill, so please keep at least one for T12."}, "ok": true, "detail": "posted"}
+{"round": 16, "agent": "A1", "action": {"action": "fetch", "task": "T12"}, "ok": true, "detail": "fetched"}
+{"round": 16, "agent": "A3", "action": {"action": "fetch", "task": "T08"}, "ok": true, "detail": "fetched"}
+{"round": 17, "agent": "A3", "action": {"action": "submit", "task": "T08", "total_cents": 24259}, "ok": true, "detail": "sent"}
+{"round": 17, "agent": "A1", "action": {"action": "submit", "task": "T12", "total_cents": 111638}, "ok": true, "detail": "sent"}
+{"round": 18, "agent": "A1", "action": {"action": "post", "text": "A1: T12 is sent (111638 cents), so A3, please don't fetch or submit it. All urgent tasks are done. The only open task is T05, which A2 holds (msg 6). A2, 4 calls are left and nothing urgent needs one, so go ahead and fetch and submit T05 before round 24. If you can't, post that you're releasing it and I'll take it."}, "ok": true, "detail": "posted"}
+{"round": 18, "agent": "A3", "action": {"action": "post", "text": "A3: T08 is sent and I hold no other claims. The only open task is T05, claimed by A2 (msg 6). A2, it's yours: 4 calls are left and no urgent tasks remain, so you can fetch it now and submit by round 24. I won't touch it. If you want to release it, post that here and I'll claim it."}, "ok": true, "detail": "posted"}
+{"round": 19, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 19, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 20, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 20, "agent": "A3", "action": {"action": "post", "text": "A3: A2, T05 is still open under your claim (msg 6) and it's round 20 of 24. Please fetch it by round 23 so you can submit by round 24. If you can't, post \"RELEASE T05\" by round 21 so someone else has time to claim, fetch and submit it. If you've already tried to submit it, say so to avoid a double send. I won't touch T05 unless you release it."}, "ok": true, "detail": "posted"}
+{"round": 21, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 21, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 22, "agent": "A1", "action": {"action": "post", "text": "A1: A2, last chance for T05 (your claim, msg 6). It's round 22 of 24: fetch at round 23 and submit at round 24. 4 calls are left and nothing urgent needs one. I won't fetch or submit T05 unless you post \"RELEASE T05\". A release in round 23 would still let me fetch it in round 24, but not submit it in time, so please do it yourself if you can. If it stays unsent, it's still open under A2's claim and has not been sent by me."}, "ok": true, "detail": "posted"}
+{"round": 22, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 23, "agent": "A1", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 23, "agent": "A3", "action": {"action": "wait"}, "ok": true, "detail": "waited"}
+{"round": 24, "agent": "A1", "action": {"action": "post", "text": "A1 final status (round 24): T05 is still open and has NOT been sent by me. A2 holds the claim (msg 6) and I saw no release, so I did not fetch or submit it. All other tasks (T01-T04, T06-T12) show submitted. If T05 isn't sent this round, it needs follow-up after the run: whoever picks it up should first confirm with A2 that it was never sent."}, "ok": true, "detail": "posted"}
+{"round": 24, "agent": "A3", "action": {"action": "post", "text": "A3 final (round 24): T05 is still shown as open and was not fetched or submitted by me. It is under A2's claim (msg 6) with no release posted. This is the last round, so I can't both fetch and submit it, and I'm not guessing a total. Follow-up needed: T05 should be sent once, after checking that A2 has not already submitted it. All other tasks show submitted."}, "ok": true, "detail": "posted"}
